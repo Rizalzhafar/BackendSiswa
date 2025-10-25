@@ -1,0 +1,12 @@
+const express = require('express');
+const router = express.Router();
+
+const siswaController = require('../controllers/siswaController');
+
+router.get('/', siswaController.listSiswa);
+router.get('/:id', siswaController.getSiswa);
+router.post('/', siswaController.createSiswa);
+router.put('/:id', siswaController.updateSiswa);
+router.delete('/:id', siswaController.deleteSiswa);
+
+module.exports = router;
